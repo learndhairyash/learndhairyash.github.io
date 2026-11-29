@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-11-29",
     "note": "Initial launch story. The original article is linked; open it for full context.",
-    "automation_last_run": "2026-11-28T14:50:46.407008+05:30"
+    "automation_last_run": "2026-11-29T14:47:39.548274+05:30"
   },
   "news": [
     {
@@ -582,6 +582,18 @@
       "discovery_source": "Google News — Indian cycling announcements and results"
     },
     {
+      "id": "union-minister-of-state-for-youth-affairs-and-sports-smt-raksha--730f404",
+      "title": "Union Minister of State for Youth Affairs and Sports Smt. Raksha Khadse Reviews Roadmap for Strengthening India's Cycling Ecosystem with Cycling Federation of India - pib.gov.in",
+      "published_at": "2026-07-02",
+      "publisher": "pib.gov.in",
+      "category": "India cycling",
+      "type": "race",
+      "summary": "Union Minister of State for Youth Affairs and Sports Smt. Raksha Khadse Reviews Roadmap for Strengthening India's Cycling Ecosystem with Cycling Federation of India pib.gov.in",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rbEpqbE00LVNZdG0yUjM1WG1LRU5MXzBwY2NUT3JMMW5BZUdoemJtWndJS2p6V2FTUUNlZ1FidU4zdUd0c2x4S3hSOWFVTHp0RGVPOVYwZXRRVjRaR0dLUW10NzZJMlB0QXpBdVB4MVhYN012T2JHenhLNA?oc=5",
+      "verified_at": "2026-11-29",
+      "discovery_source": "Google News — Indian cycling races"
+    },
+    {
       "id": "kerala-secures-top-spot-at-south-zone-track-cycling-championship-f4acbab",
       "title": "Kerala Secures Top Spot at South Zone Track Cycling Championship - Rediff",
       "published_at": "2026-04-12",
@@ -771,6 +783,18 @@
       "summary": "Once known as cycle capital, Pune gears up for India’s first Grand Tour cycling event | Hindustan Times Hindustan Times",
       "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWWQtb0stSVpDVGpZR3BNWm9BZDZYMlg5Tlk1a2l5VkIxeUFpckJGYi15YTFCVW5nMjl4Sy1OcVZLMVVsbjRIeTNuaW1PdVdNcHZod2dESFFBVERJb2RLME9taTNQaVZGT2lBUHJ2QlhWNVppX2wwbTlXLVZaSHpMbmpBSXg5dVgwRXVTZF9VckRucVZ5djdaRzdNci1nYmM3R0tlckZTcHVpc2xhOEZISGpYMkxlM3ZadmdHem9oaHpfZWdJWHJ2YTBZeXVJVjBSZnVBWklFQ21qSUFxb2RQdDBGWVVzYzZx0gHuAUFVX3lxTFBJTktDaHBOQ0xzTWtiZFVmOG92TEVEd0JVRlRJenlISUdhWUI0N3pjMjNIZUZCQ3cxeG8xTnNSQk5MSkQzbDcxR1czTmktWktiMjltQ2tJUm9rRDJKRHpRaVJXRkZ6YWlsQk41WmtfQUlDX1doR0M0MVFrajBlSEFrU3QzaUh1OGpnOTlOTC00WjYtdE1pMWVydjhhRXR0TWdvNkFEdkNpcnVvcjRGYWZHWl9oaVZSZGIyenNSb1NvdUNlTEIzcUlCd3MzS0Exd3BWMjZDcktPRjVUMVd1TC1tdjI5U0tKaXZUejc2S2c?oc=5",
       "verified_at": "2026-11-05",
+      "discovery_source": "Google News — Indian cycling announcements and results"
+    },
+    {
+      "id": "indian-sports-wrap-december-16-india-to-host-first-ever-uci-2-2--849b45b",
+      "title": "Indian sports wrap, December 16: India to host first-ever UCI 2.2 cycling event in Bajaj Pune Grand Tour next month - Sportstar",
+      "published_at": "2025-12-16",
+      "publisher": "Sportstar",
+      "category": "India cycling",
+      "type": "race",
+      "summary": "Indian sports wrap, December 16: India to host first-ever UCI 2.2 cycling event in Bajaj Pune Grand Tour next month Sportstar",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQjhCMDZiZklkUUZEYlp2N0VvbWdYYjc4ckRURUVYck5IazNybDV6SklXMXZMdElkdm04YnZFajNMRVZ0UWxibUM3ZEhiVk5aV0hQTmU4amFoS3IxTUh5SW5tMW01RWJ4NEtWcGlydVZHZFhLV09YNk5pZ2V1UW5nak9WZXZsamxTMlNqWkFYZ0Qxc1l2MUlfQk5SRzZySmFyNFNIOF9jZUQ4TEVhSXJ4MTBDVEpvdGtURlhzRXZTRjBNNGtpcnZWU3ZVWGnSAdMBQVVfeXFMTzhQZ1lPd1lmbWRKcmo2Z1lGUmlGMVVrVkh3dUprd19sekJaWmVYZVk0VncxdGdnaXAtUlhDZjVOM3BDbktnR3d4RFIwUHo1cDhieXZRVlp1eEVLUkNVM2ZPSVR4Z3FndG1qdzlMa1RON0ZwbXQtNXBBR3cwaTFvdjAxVEJBZURGUGFlQjc2MHUzMW1wQnpNTmQyOGVSWWtrZnRwU2ljREJTZ3FNVm13OW02UEdQMFhoTC1SdXVwTGpxajgwcS1hbTNHbWZmT3A2ZnBtZw?oc=5",
+      "verified_at": "2026-11-29",
       "discovery_source": "Google News — Indian cycling announcements and results"
     },
     {
