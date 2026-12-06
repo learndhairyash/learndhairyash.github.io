@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-05",
+    "last_updated": "2026-12-06",
     "note": "Initial launch story. The original article is linked; open it for full context.",
-    "automation_last_run": "2026-12-05T15:11:50.511525+05:30"
+    "automation_last_run": "2026-12-06T14:53:36.460903+05:30"
   },
   "news": [
     {
@@ -27,6 +27,18 @@
       "summary": "OU velodrome gets a facelift ahead of Khelo India Games The New Indian Express",
       "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYV9nZXJ2MF9nNUUxNU1aUDBVdV9jS2lwZUV2bEo5UTZXallxeXJSdTBkMTM3WE8tbVFCekJKTUZWWVFEcEFlb2dLdV9LVDlWNlp4ZXV5bkxKcW1YV0tiZ2hPbmQ5VV9yRkVyblNZT19OOENqQjVEWkRjNVZfUk1OR0FSR3JES3NCZzFJS21KemFWeWVUaVRHRXFSRDN2ckxWR2huTmV5clB6ZUNsUlJEenBOVTlMYkU1SUlN0gHIAUFVX3lxTFBWNGF6M2dVU2k4YjNUbFVCczE1Nkk4b3FSVXE2RjM3cEs3Z3ROR0x2dEFCWF9wVkI5M1VCcFVlTnlqVjdFX3BNUjdDLWhSaTNudHJqczc2NWN6dDVkMTZINDhoQWtDbzU2eGRzeXhzSWVkdDlhTDVsOGVUZ2gzdm9EMnUxUzhyd0JIbGRtNWVaR1hnbm5EMlMzTkdmZWdCY3pocVhhMUZNY08xWFhhcmUyZWNjQjRyanVhSHVHOWxUSExzcmo1OFo5?oc=5",
       "verified_at": "2026-12-04",
+      "discovery_source": "Google News — Indian cycling races"
+    },
+    {
+      "id": "ferozepur-railway-division-cyclists-help-northern-railway-clinch-7772cc2",
+      "title": "Ferozepur Railway Division cyclists help Northern Railway clinch overall championship title - Babushahi.com",
+      "published_at": "2026-12-03",
+      "publisher": "Babushahi.com",
+      "category": "India cycling",
+      "type": "race",
+      "summary": "Ferozepur Railway Division cyclists help Northern Railway clinch overall championship title Babushahi.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HRHVfb055cDU0dHZ1YnpOcGFUTUVweVpEd29DZlVyZHBPQ0ZPVmxaMDQzbkFYbWVXMnBYQmZDTXRWNGZBZ05YSEh0MkxsRkRnck5INnREdDV4aVl4WXc?oc=5",
+      "verified_at": "2026-12-06",
       "discovery_source": "Google News — Indian cycling races"
     },
     {
@@ -846,6 +858,18 @@
       "discovery_source": "Google News — Indian cycling announcements and results"
     },
     {
+      "id": "pune-grand-tour-cyclists-gear-up-for-the-unknown-a-climb-before--b4c605b",
+      "title": "Pune Grand Tour: Cyclists gear up for the unknown — a climb before end of second stage - The Indian Express",
+      "published_at": "2026-01-20",
+      "publisher": "The Indian Express",
+      "category": "India cycling",
+      "type": "race",
+      "summary": "Pune Grand Tour: Cyclists gear up for the unknown — a climb before end of second stage The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ1o4TE1OSjFOWmlWTjczTTFKd0xSM1MtdjZJUVNQV2NQLXdOdnI5MC1ZeVR5Q1FLQm1MaWdjSnZVbHZaN1ZKQXN5Q1dDV1htVW1hMFlJX253cTFQWkpoWHJxT1pYRVBJR2pHWFgwcWYwbmZQYVI4X2VQMER6Y2t1RnN0UjR0Z25LRk1ScnU1bDA3akJPdFpCd0RFLUQtQzV0eUl6a0ZUaEZRYnRSTTVITEZYUFlrQWvSAb4BQVVfeXFMUDZDbXhQanRaSzdzZ25QRWpoRUVNWlk4ZnM4SWgwOWdPX25TSVhfY3FrRXhMQTFFWE5fMmpQX1dnR2JpTVlTSEtzR3o0SHRXZ1FmOFFGOUtabjNsMG9KdS1zOEdDa296azdzVjdWUmZYV1FsUHhueVBwbm53b1RvMHNNZ3RhNW5rekw0aUNOWi1NdTRMQ3JBTFBVSE4tMWNUMlkweFFnQUUxS29nWjREbXFKRjRqcFhJQmJuTmQyZw?oc=5",
+      "verified_at": "2026-12-06",
+      "discovery_source": "Google News — Indian cycling announcements and results"
+    },
+    {
       "id": "pune-grand-tour-2026-fergus-browning-claims-prologue-as-india-s--6cf08e4",
       "title": "Pune Grand Tour 2026: Fergus Browning claims prologue as India’s first continental cycling road race gets underway - Olympics",
       "published_at": "2026-01-19",
@@ -867,6 +891,18 @@
       "summary": "Pune Grand Tour: How a lapsed ‘cycle city’ clinched India’s biggest international cycling race The Indian Express",
       "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGhJOHNLWXZqc2p1MS1OZUVURmh5UHotX2h5TkhzcWl3OFNiTmREVVdLakxMQi15ZG9TVm4wTEhQbWRwOUZfeW5kYlZXNWF3QVNvajhQZk91LVFuTUVtY1FrQzNoRHdUWklMT2gxS2gwYVlaekJWaVBNOW5OTmd6d3JxcGd2OThxSUliVmt6Szk2c21TMy0yX01XONIBogFBVV95cUxPX3FoSkhRZEN3cTktbTVUS0RCeUR0SktUbGRaNi1Db29GMlQ3TFB2Y1U3V1NYOGdNN1V5ZzdUQl9pTlRkb185bzdjTXYyMExOcllicDlZOEg2Ujhxcm1pSk0wbHZUTno0dnVWRnllbDJndlVVNW1STWFiRlh1OFdPMHF5VVpFRXhKTDdKVm14Y3BVREJhWjZSbTgxa09sWEU0MFE?oc=5",
       "verified_at": "2026-11-13",
+      "discovery_source": "Google News — Indian cycling announcements and results"
+    },
+    {
+      "id": "pune-grand-tour-local-cyclist-surya-thathu-on-racing-at-home-glo-6bf8d79",
+      "title": "Pune Grand Tour: Local Cyclist Surya Thathu On Racing At Home, Global Competition And More - NDTV Profit",
+      "published_at": "2026-01-19",
+      "publisher": "NDTV Profit",
+      "category": "India cycling",
+      "type": "race",
+      "summary": "Pune Grand Tour: Local Cyclist Surya Thathu On Racing At Home, Global Competition And More NDTV Profit",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaHY3YUk3R0NlZHZJS0drbjdWeWdTZ2FwaUU5Unk0NTNFOW10eWR0U3B4QUtPYjA1RGdEdG1ybGN0OEpDRTU3eF9mOENDMnpHSlFuVVVfVXY2YnlieHU1U0x2b3lJdDlERE1lNjZ6M1ROZnBtV3VlQTNjUzVFVXhrNUg3Mml5elF6eDFxRlBfNlM0cTBTTHlHdVpsT2tqdWZmczNVQllSVzNhVTVHWGFYZDhZQXdiTEwtaXNhMDZKdGdxU1dBMEJQOFJfVQ?oc=5",
+      "verified_at": "2026-12-06",
       "discovery_source": "Google News — Indian cycling announcements and results"
     },
     {
@@ -1167,18 +1203,6 @@
       "summary": "Asian Track Cycling Championships 2022: Indian cyclists win two bronze medals on Day 2 Olympics",
       "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTEhKVVhmXzNPbjR4Z2lPRXNyT0phd1M5UEdDYUxoOHN6dW9LUTVSUTU3SExzM0NnWW1VSFFmYmxoN0tPSXVfUi1wd1VMVUFlUXQ2U3VYalRiMUhJUGJhNWpjalcyUUhhUy10YjYwNDJaOUJFdTNHUTJONzAzSE9TTERLVmxIczdnUnRNMXRNQ0o0bE83bFE?oc=5",
       "verified_at": "2026-11-05",
-      "discovery_source": "Google News — Indian cycling races"
-    },
-    {
-      "id": "asian-track-cycling-championships-2022-india-s-ronaldo-esow-look-a844b7e",
-      "title": "Asian Track Cycling Championships 2022: India’s Ronaldo, Esow look to shine in Paris 2024 Olympic qualifiers at home - Olympics",
-      "published_at": "2022-06-18",
-      "publisher": "Olympics",
-      "category": "India cycling",
-      "type": "race",
-      "summary": "Asian Track Cycling Championships 2022: India’s Ronaldo, Esow look to shine in Paris 2024 Olympic qualifiers at home Olympics",
-      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMzBRSThpV1N4dE1fWHYxb3hDWmRzcGNKaVpZblNYTUg0bU1hWTFxLXdodEpDNTIwdkM4THRERThLd3EzZW95OGxyZmhxdjhwTlZ1S0lUdkROV2pPT0RmWHJWVmNHNEJRaXZ5TzVRbzlLM1NicGxvem45RHpWZURoRzhXOXpHa0h3MXR0R242WFhSMVd6UlpDVVFMS1Y1c3plTFE?oc=5",
-      "verified_at": "2026-11-13",
       "discovery_source": "Google News — Indian cycling races"
     }
   ]
