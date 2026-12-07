@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-07",
     "note": "Initial launch story. The original article is linked; open it for full context.",
-    "automation_last_run": "2026-12-06T14:53:36.460903+05:30"
+    "automation_last_run": "2026-12-07T15:57:02.329699+05:30"
   },
   "news": [
     {
@@ -42,6 +42,18 @@
       "discovery_source": "Google News — Indian cycling races"
     },
     {
+      "id": "punjab-state-road-cycling-championship-concludes-the-tribunehttp-5351884",
+      "title": "Punjab State Road Cycling Championship concludes - The Tribune",
+      "published_at": "2026-11-29",
+      "publisher": "The Tribune",
+      "category": "India cycling",
+      "type": "race",
+      "summary": "Punjab State Road Cycling Championship concludes The Tribune",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWxDcXBNYlEwb3h4Tm5seDVIU3ExbHpfZzlUamVJOVhNRVZMeG10RzFpbk45MER4dVJ3VDlHc0xrMUc1YmI1WkxHZW5yY0JLWWhka014QzdHUlFvLVNLQW5nMmNIc0pnUEQ3dzZMSU5VQjVxZzdEOW1zdXd4bU5IdUFmUnI3bl9BekZTOGh3VHpaSXRkVkR30gGbAUFVX3lxTFBqZ2ZiQWpsSEZnLWlqbE9hX3lUXzR1bWlCSnVyS2ZfLVh5SjJoQU45OFFVVTBGZzlVY28yclplVDF2TFFPYUpnM242Z0t6LXFpbFNsdG5RVFZtQTZSLU13TjFVLW90a0w3WkFCc2NBazhCWlZuUEdiRUlRYWZFRHlnSkQ0a0MwU1hYaHEwSHJkMENUbDQwdFEzZ3dF?oc=5",
+      "verified_at": "2026-12-07",
+      "discovery_source": "Google News — Indian cycling races"
+    },
+    {
       "id": "argentina-boss-lionel-scaloni-books-2027-cycling-world-champions-63af3d2",
       "title": "Argentina boss Lionel Scaloni books 2027 Cycling World Championships berth in France after Patagonia podium - Goal.com",
       "published_at": "2026-11-23",
@@ -63,6 +75,18 @@
       "summary": "MU cyclist Th Gyananta wins bronze at All India Inter University Competition 2026-27 The Sangai Express",
       "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRTlXZHBRdWNDa2l1aEkzNlNSclJhU1dvVTZrM3k0cEFXelhtSU03QWtraGJDb0ZKUGZlSkJYeE1vamFvRXBiVW1lZld5N0kwOUw2R0QtRTlRSjdoV1ZpMTNadVEtcjR6VkVVa2ZWR1EwSkQzWlRBQ0E1VkZFSGI1eURTcC1xeC1naGt1ZGlNZ09pcXZoREwwM0VMQ2lDZkRSdjNkZUxNUGZjSUc3TWd0Q1I2bXdtNTlVT1NfN3BGQ2RCdDVLTjA1bEQ4aVFZNHl5elA3RVUtNXZFaGNyMWk2bGhjbllOQlUtRnA3cmR3enZtX1ZxeTh5eA?oc=5",
       "verified_at": "2026-11-22",
+      "discovery_source": "Google News — Indian cycling races"
+    },
+    {
+      "id": "gndu-women-s-team-pedals-to-inter-university-cycling-crown-the-t-6a31fa8",
+      "title": "GNDU women’s team pedals to inter-university cycling crown - The Tribune",
+      "published_at": "2026-11-21",
+      "publisher": "The Tribune",
+      "category": "India cycling",
+      "type": "race",
+      "summary": "GNDU women’s team pedals to inter-university cycling crown The Tribune",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLUIxNlpPVTRWSU5TUDlsendyekhmczdqaGVHU2pqeWxBQTh0dk5hSjFndjh6aDRHTTEtUTBKcm1WeFRRU095SFU0WVZXcThGY0piSk5QZXdOSmgxNVNweUs4czVEdTNnVDRscWlCYUJaNTYtRHZhSElTS3hkMWdCbkZXMi1UY0lPS09JY3NVRnFuLXUyZEliZVp2Vkc5bHBXYUlZ0gGnAUFVX3lxTE1UejEzRDJzRnNtU1dZZWdhQUgwaXhTT0NMazhBa2ItMV9SSjZ1S3M5TlFYa0NWRFVQY2syaHpJNWFLTHZGTmtRVTJGTTBvZ3ZxbnByRjdhX09oV3dFTXJVWkJ0Q01iVzVfejIzbDViZFNKT3R6VUJzM0NvV0FXWmRMUmU1ZUFqaU9kN2toeldZOWc4amtvTXVZdG1DemZKT3BfRUtTQkNj?oc=5",
+      "verified_at": "2026-12-07",
       "discovery_source": "Google News — Indian cycling races"
     },
     {
@@ -447,6 +471,18 @@
       "summary": "Pune Wins Historic Bid to Host 2032 UCI Cycling World Championships Sportscape Magazine",
       "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeThRbWtyVERyUVY0MlRSRVJFYk94c1o5V1VlemUxVmhrQV9DUGVrRk5pX2FSNWdVNi1sZm9sUE12U1NBUzdlX0pOR2k4OUFwWkVtaTVqRjA3b3gybjdDSDBIc1VkUmNFcDFCZ08wNjBrMENBVnl0LXJScDRCdjNYTTZZYW1DSzFMbEFoNjlZcGZNN0hUbXl4VmVFM01vbkMyTnBfdEpyOG0xQm8?oc=5",
       "verified_at": "2026-12-05",
+      "discovery_source": "Google News — Indian cycling races"
+    },
+    {
+      "id": "pune-to-host-2032-road-cycling-world-championships-in-historic-f-0d99849",
+      "title": "Pune to Host 2032 Road Cycling World Championships in Historic First for India - The Bridge Chronicle",
+      "published_at": "2026-09-24",
+      "publisher": "The Bridge Chronicle",
+      "category": "India cycling",
+      "type": "race",
+      "summary": "Pune to Host 2032 Road Cycling World Championships in Historic First for India The Bridge Chronicle",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPazZTdTJzbGE5anVfMjBjWHJXSEhrVFFxci04b1BTa2JDSG1uX0ZOYWgtOUV1OHY2UUp5dGpBMV84d3dFOXc1c2tpM19QQzBIZDRmTWlYTG9zdTZCRDVDUVNhOEp6alR4Sk1NeXVkNDFoOFdQcjJjeXU3dmo2bWZwWVZBdm4zc0hQSHYxcUNsYU12MXUyMEU1djdFbFgxblNVb2dZVV9PUXBtNW9MeUJHbWpzX2djQ1pVREHSAccBQVVfeXFMT2NnbEs1elhnejVta193SXNNQ3lPc0hfUEwzME9OOHprZjVJaGo0djV5alhYT3V0WmRHbC0yMFNKQzN5dm1vb3JId0Qxbm5tdEdHTENaTUo4MHQtdzZwU0ZxdlRfaU1pdlFHbTJzRDhieHJzd2pscGduX1Btb05ZdFFMZnBQOWpKYjlVQUM0NHZ6bEdEcWhraGdoTDktNVlta3k5dFkwMXVnRFNzZUs0R1o1MU9RcVNhRi05LTBVazNhU2t6TjFMZw?oc=5",
+      "verified_at": "2026-12-07",
       "discovery_source": "Google News — Indian cycling races"
     },
     {
@@ -1168,42 +1204,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVktRM1RLZ0E0cEtzb2t0dDFETTQ4d0F3QlZjVFN3WVdmUXltaU1USVdUMEtGRUpudHBPb0RUMjI2MUY3dzBiQXg3RFF3Z0ZxWWREZlpob1ZsVnNzQW13TUVaMVpOUmhiN1oyamQzbE8yLVROQzV1VzlYYlZzdGkweDhhTlIwMUZHa3hURjk5dGx2bW5EaU9NeEI2XzRNQmNl?oc=5",
       "verified_at": "2026-11-05",
       "discovery_source": "Google News — Indian cycling announcements and results"
-    },
-    {
-      "id": "asian-track-cycling-championships-2022-india-finish-with-nine-se-86dc7e0",
-      "title": "Asian Track Cycling Championships 2022: India finish with nine senior medals - Olympics",
-      "published_at": "2022-06-22",
-      "publisher": "Olympics",
-      "category": "India cycling",
-      "type": "race",
-      "summary": "Asian Track Cycling Championships 2022: India finish with nine senior medals Olympics",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZG9Dbkx5VTdYcnAxYWk2RXRFN1lSSnhIM3V2bGxrdHlQLVNMbWdBMUNhcEw4TEh6OUNkOEphS2thd0RBUUc5TWl3OEJLVzYyczlXWm96UDQtcE1OUWZENW1kOWlOVXVRdDVxQzl2aWt3enNYUVpkWmZSSUg4a1B2Z2xjcmxVYXM4R1N6LUpZVV9ZSkFHU3FBYV9TVzZqZw?oc=5",
-      "verified_at": "2026-11-05",
-      "discovery_source": "Google News — Indian cycling races"
-    },
-    {
-      "id": "asian-track-cycling-championships-2022-india-s-ronaldo-singh-win-687138f",
-      "title": "Asian Track Cycling Championships 2022: India’s Ronaldo Singh wins bronze in time trial - Olympics",
-      "published_at": "2022-06-21",
-      "publisher": "Olympics",
-      "category": "India cycling",
-      "type": "race",
-      "summary": "Asian Track Cycling Championships 2022: India’s Ronaldo Singh wins bronze in time trial Olympics",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlVLWldGYlB3THJUd1d6LTZnSGZpR1dRR3NnajcyX1lCLTZWS3Q5bzN2eFRrakxhaHpCTllXWEdyOUFqa0lwNG5NSTdBdGI2WjFDUmVBNEFvQnFjdGRvTnY2cWdveUJ2X19YQWNjYWViREpXYTRJLV9sYjBjaDM4b1pvNi1UYmctU3ZSVEVUNmRMdUp6SkE?oc=5",
-      "verified_at": "2026-11-05",
-      "discovery_source": "Google News — Indian cycling races"
-    },
-    {
-      "id": "asian-track-cycling-championships-2022-indian-cyclists-win-two-b-1c6296e",
-      "title": "Asian Track Cycling Championships 2022: Indian cyclists win two bronze medals on Day 2 - Olympics",
-      "published_at": "2022-06-20",
-      "publisher": "Olympics",
-      "category": "India cycling",
-      "type": "race",
-      "summary": "Asian Track Cycling Championships 2022: Indian cyclists win two bronze medals on Day 2 Olympics",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTEhKVVhmXzNPbjR4Z2lPRXNyT0phd1M5UEdDYUxoOHN6dW9LUTVSUTU3SExzM0NnWW1VSFFmYmxoN0tPSXVfUi1wd1VMVUFlUXQ2U3VYalRiMUhJUGJhNWpjalcyUUhhUy10YjYwNDJaOUJFdTNHUTJONzAzSE9TTERLVmxIczdnUnRNMXRNQ0o0bE83bFE?oc=5",
-      "verified_at": "2026-11-05",
-      "discovery_source": "Google News — Indian cycling races"
     }
   ]
 }
