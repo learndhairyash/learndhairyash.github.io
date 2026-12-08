@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-08",
     "note": "Initial launch story. The original article is linked; open it for full context.",
-    "automation_last_run": "2026-12-07T15:57:02.329699+05:30"
+    "automation_last_run": "2026-12-08T17:48:14.091655+05:30"
   },
   "news": [
     {
@@ -483,6 +483,18 @@
       "summary": "Pune to Host 2032 Road Cycling World Championships in Historic First for India The Bridge Chronicle",
       "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPazZTdTJzbGE5anVfMjBjWHJXSEhrVFFxci04b1BTa2JDSG1uX0ZOYWgtOUV1OHY2UUp5dGpBMV84d3dFOXc1c2tpM19QQzBIZDRmTWlYTG9zdTZCRDVDUVNhOEp6alR4Sk1NeXVkNDFoOFdQcjJjeXU3dmo2bWZwWVZBdm4zc0hQSHYxcUNsYU12MXUyMEU1djdFbFgxblNVb2dZVV9PUXBtNW9MeUJHbWpzX2djQ1pVREHSAccBQVVfeXFMT2NnbEs1elhnejVta193SXNNQ3lPc0hfUEwzME9OOHprZjVJaGo0djV5alhYT3V0WmRHbC0yMFNKQzN5dm1vb3JId0Qxbm5tdEdHTENaTUo4MHQtdzZwU0ZxdlRfaU1pdlFHbTJzRDhieHJzd2pscGduX1Btb05ZdFFMZnBQOWpKYjlVQUM0NHZ6bEdEcWhraGdoTDktNVlta3k5dFkwMXVnRFNzZUs0R1o1MU9RcVNhRi05LTBVazNhU2t6TjFMZw?oc=5",
       "verified_at": "2026-12-07",
+      "discovery_source": "Google News — Indian cycling races"
+    },
+    {
+      "id": "india-to-host-first-cycling-world-championships-in-2032-khel-now-a5dcaaa",
+      "title": "India to host first cycling world championships in 2032 - Khel Now",
+      "published_at": "2026-09-24",
+      "publisher": "Khel Now",
+      "category": "India cycling",
+      "type": "race",
+      "summary": "India to host first cycling world championships in 2032 Khel Now",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOamZYS2ZOblZteWhlU3M5ZWpid3M4S3EzTzBnSnF1ZmpONk5FbFk5b1ltOEMtZGpMY2V2dUFlaFlNLTJrcU5QaWtFcEdlMmZHWTdWNVNpaWVhQXo1WGZIaFE4bVltUkpQUUtkeElCQlkzc3NZbjlzNy0tcjQ3VllYdVNR?oc=5",
+      "verified_at": "2026-12-08",
       "discovery_source": "Google News — Indian cycling races"
     },
     {
@@ -1192,18 +1204,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa21mbEtWNGlIckMta250Y2pxeVU4ZEZBYklRM1k3UzV4ajZhQnVDNjQ3eEo4RTRZTVk5QVlCQl9oMGRCWjJnYjFMVzlOb0VHRVJOUklHMGNEN05uNzZBMnBiVHU5RkFkaGx5azg1UjRObTJoUC1rczBWNk9kdEhmdjdzYnVhbW5WTU42ZVJsUkV4ZnBUeWpDY1g4X3M0cHVQV1E?oc=5",
       "verified_at": "2026-11-09",
       "discovery_source": "Google News — Indian cycling races"
-    },
-    {
-      "id": "cycling-at-commonwealth-games-2022-indian-teams-make-early-exit--ba77062",
-      "title": "Cycling at Commonwealth Games 2022: Indian teams make early exit on Day 1 - Olympics",
-      "published_at": "2022-07-29",
-      "publisher": "Olympics",
-      "category": "India cycling",
-      "type": "race",
-      "summary": "Cycling at Commonwealth Games 2022: Indian teams make early exit on Day 1 Olympics",
-      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVktRM1RLZ0E0cEtzb2t0dDFETTQ4d0F3QlZjVFN3WVdmUXltaU1USVdUMEtGRUpudHBPb0RUMjI2MUY3dzBiQXg3RFF3Z0ZxWWREZlpob1ZsVnNzQW13TUVaMVpOUmhiN1oyamQzbE8yLVROQzV1VzlYYlZzdGkweDhhTlIwMUZHa3hURjk5dGx2bW5EaU9NeEI2XzRNQmNl?oc=5",
-      "verified_at": "2026-11-05",
-      "discovery_source": "Google News — Indian cycling announcements and results"
     }
   ]
 }
