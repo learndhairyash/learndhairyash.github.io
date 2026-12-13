@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-13",
     "note": "Initial launch story. The original article is linked; open it for full context.",
-    "automation_last_run": "2026-12-12T21:29:51.603582+05:30"
+    "automation_last_run": "2026-12-13T20:28:27.006403+05:30"
   },
   "news": [
     {
@@ -39,6 +39,18 @@
       "summary": "Jigmet Choeyal and Star Narzary shine at 9th MTB Tawang The Arunachal Times",
       "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYTdEMlgxQ0ZEbjhEdmJHQ1ZQNFlzZ2kxOXB1WVB6aGF5LTMwcmpmcE9paWN3a2c4MGduREdmdkVNRGRDZnlva3duekI5NWZYdkRfeUVHczM3bXFoRERNWm5ZSEVlbG52VHRfeUtSdERoYjd2WUY2Vm80UHY4R2dTTGZjM3A4RWZuWVlNZElITkFRYkp5S29XZg?oc=5",
       "verified_at": "2026-12-11",
+      "discovery_source": "Google News — Indian cycling races"
+    },
+    {
+      "id": "india-cycling-event-hit-as-pakistan-bangladesh-pull-out-rediff-c-791a3ba",
+      "title": "India cycling event hit as Pakistan, Bangladesh pull out - Rediff.com",
+      "published_at": "2026-12-10",
+      "publisher": "Rediff.com",
+      "category": "India cycling",
+      "type": "race",
+      "summary": "India cycling event hit as Pakistan, Bangladesh pull out Rediff.com",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLVhSUklJV1FVUkRidnZYRmkwRTgxUFJrQ1VXeElSYTBvXzhzd1BqcUNZX25STGNyMy12azBpbVpiNF9rNUVHTmR3OTZub1dFNUlhQmIwX0FkMERfUjNYdWgxNWtFX19wdFVaMG1hTnp2ZTdGcXRuRHJOaHd4QW9PRnl2YmJBWDRvWVBwZ0R1TUJ3T0RxUUZYdkIxenEzMVRyRjBSTFZxcEt0VHp0VWpiRzh4c0VwUdIBuAFBVV95cUxQcjZ0MUJtT2hhWkg1aHZ6SEk4TkhOX2xGdnVHa3AycmVOb2stSElMUkVuT2oyZlhoRkMxalVGTkwzVXRuUVpkYUdWV3g5ZlVoZjVzdkRJNXo5cmQxLV9GSG0zSzR4QkFxQl8wdmtQcUZHcXZXUUpraDM3Wl92bk9fdUJ6MzRaWlNBX2VRMlJPaTBVZVJhWXJWWlN6WlI1ODlORkVoQ05XNk1DcW5XcVB3ZlZuYzZpdlVx?oc=5",
+      "verified_at": "2026-12-13",
       "discovery_source": "Google News — Indian cycling races"
     },
     {
@@ -1191,18 +1203,6 @@
       "summary": "India add more gold and silver at Asian Track Cycling Championship Rediff",
       "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORnBObXVjdFdDakJ2d3VZdUJlRDhXNW82alZKU3VzUTlVUk0wQm4tQnpXeE5TWFVHLWNYR1l0R2tGZHpBay1kdmp2MFRXV0RGdnVQWDl4ZEJOX0dJTnBnV21zVGZRVXo3VGdVUFF5SlRCTWlvaGJEdVgtOHNRbHMtUzFPUlRHWFhKQ0Z5cHhtVVhob1owOWRaZEhJcVF4TmVHOUs3RDg5UFg1VlpDczlEcTNsV0tiUGvSAboBQVVfeXFMUHlUYzVEdU56VHBzYmt0VEJqejlTSHA1czZ0QlNqZk5FR2UzQmtHSHF3Vl9QR0V0OWZtMnF1VTdtSUJ0X3pLV2lfdEU5QlRYVGxWc0VzWm90cVVkMVZQTkRXQmVUcnlfT1d4ZHNZMV9QNVZESFV0YXpESUNqVUp6S3VIY2ZzZ2NuRmdtbUVvYjFua2VkcFpWUGYzMDUweDFGVjdrOW5JTUl6TkpEU3A3U1BPWTNLbno4Q3RR?oc=5",
       "verified_at": "2026-11-05",
-      "discovery_source": "Google News — Indian cycling races"
-    },
-    {
-      "id": "india-win-four-medals-on-day-4-of-asian-track-cycling-championsh-5d00f59",
-      "title": "India win four medals on Day 4 of Asian Track Cycling Championship - ANI News",
-      "published_at": "2024-02-24",
-      "publisher": "ANI News",
-      "category": "India cycling",
-      "type": "race",
-      "summary": "India win four medals on Day 4 of Asian Track Cycling Championship ANI News",
-      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYVdSTlZEeGxvaURoWTlzSU9ZREt1Nm42YXJKZENDb3RRanJMVTV4ODMtMzQ0SXhPS0lZdU1oenIzVENRRFlzR1pXZFFOYk05WHJBNFpmZTR2WjVrRHRwaHdYMndfMHhmV1pIbnFIaENzdzg1blNwa1ktaUJZVjBzWWRGVURXZ3JCV0h4NU1UY2o1Q3JXdFhZd3FWR19GalFDQ1l6VE1OY0ZXajhWWWZPRnp2ZHVtRlNfVU14Ti1BUQ?oc=5",
-      "verified_at": "2026-11-09",
       "discovery_source": "Google News — Indian cycling races"
     }
   ]
