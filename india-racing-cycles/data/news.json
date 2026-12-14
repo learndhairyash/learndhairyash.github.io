@@ -1,10 +1,46 @@
 {
   "meta": {
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-14",
     "note": "Initial launch story. The original article is linked; open it for full context.",
-    "automation_last_run": "2026-12-13T20:28:27.006403+05:30"
+    "automation_last_run": "2026-12-14T21:46:52.833992+05:30"
   },
   "news": [
+    {
+      "id": "cycling-federation-of-india-upgrades-indira-gandhi-indoor-cyclin-5758cf9",
+      "title": "Cycling Federation of India upgrades Indira Gandhi Indoor Cycling Velodrome ahead of Track Asia Cup II - Sportstar",
+      "published_at": "2026-12-14",
+      "publisher": "Sportstar",
+      "category": "India cycling",
+      "type": "race",
+      "summary": "Cycling Federation of India upgrades Indira Gandhi Indoor Cycling Velodrome ahead of Track Asia Cup II Sportstar",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcmRNQjJNVnBZT3ZXbHlRdlhLdXFuZmtfTy1DbzZRcjFKZmdJODF5VkhGYzN4OXRlYXJIOXpEN2hOTVBULXo4dXRpWmJNT25jQXFvQlZmSXpWNk12WHBNNmE5eHhEZnByV0F3WXhEdi1nWVNNcm42bjNBck00RTJzRkI5MDBQWHB4U3lCOXQzTnBEdVNON0s0QktoVHJ4OEN4NjA4SzVDclZGWmFCMlVqWGFXOGttTENROEcwbEZnRU1iSEJnUkhvUDFITEhLTDhYb3F1UlBFblPSAd8BQVVfeXFMT0ZKQWRjQmVXd0Q2ZldvdDBwUmg4NDA4WjZfQWJvYXJUTm5SRjJSTlBKWmJiWFE4NUNMYVdveFpTQy1VMHRvdF9YV01QU0tnYXhnbkFLLUxhNnVyVDBkUGxxRC1LLW4zMXcwenQxRDNoSlN4ZzlYMF9wTWx3SWZwRVo4WEJvZ2tIaVJ4TDg2MGRJNHFFaGxBOFJRUmp1UjBHa0N5RFJzWUdySXJYRVNOenpjZ1gzSWxaQ1BFcWRaRWNPa1RxRThEYzdhNjlXN3hSbUJKMEQ2NGVmb2dDNkV4QQ?oc=5",
+      "verified_at": "2026-12-14",
+      "discovery_source": "Google News — Indian cycling races"
+    },
+    {
+      "id": "cycling-federation-of-india-upgrades-indira-gandhi-indoor-cyclin-b987b7c",
+      "title": "Cycling Federation of India upgrades Indira Gandhi Indoor Cycling Velodrome to world-class, Olympic-level facility ahead of Track Asia Cup II - The Tribune",
+      "published_at": "2026-12-14",
+      "publisher": "The Tribune",
+      "category": "India cycling",
+      "type": "race",
+      "summary": "Cycling Federation of India upgrades Indira Gandhi Indoor Cycling Velodrome to world-class, Olympic-level facility ahead of Track Asia Cup II The Tribune",
+      "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOaEg3YnRPZlJzcFVoaXg4ZjhScDZqWXlDMWFjTlI3WGpkUmJheXVOOHh3WGNFR3dQNTVLaU5ZVmFIYi00dHN2Ml9LejdpclZsN0twQ0hHZnZLcWZhR0pfRFlmNUg5X3lRQWwwRE1NbXUtRnNSZjlOSlZkQXlYOWxJMXppNHF3aWFSUGhIWUxKLTE2RGJwZDFxNUNHRFdwc3lRN21BSDFtdnVrbTc5M1N5NW9vV0VZLUN1YmRpTFRWWGw1NGZsX0NpTlhqRVJIalY1ZFRGejlxLWxxNWRpMTNTQTN1VkljcENpenk0STh2bUZnYTFWa2ZpbnB0T01EQ2NvVmJlVjlHTm8yOEN2SENN0gGTAkFVX3lxTE53MHVPeVpfU05HVllKV09NSEl0ek1YN29KLWwxdmFyLUNWSmJOY1lTQm55aFlqd3pqRC1iS3p6NFBoV1FlMHlZQXN0Z1hGck05UnBlaXIxblgtSFZENEJTSEJUaE9XOXNzX0Q1V3Q4RWw0UEx3WnhzT2c2aGx6M20wdjAxaHpQeUNKb3REZXJLTklBQVZoc3NqRkFWejNfM0RMekVQUTA3d0xWS1Znam5xUnZQNF9aWHI3T1lxY3pWRjFwdV9OYnk0RzhmUjN4RTByeXZ3ay1Kem5xOHkxTVltclFHN0dDdGN5UnRzcWVLSmNIc25EQXpHRzd4Vk5MNlFHQkdDVktmNnREY1FlMGc3UTBZ?oc=5",
+      "verified_at": "2026-12-14",
+      "discovery_source": "Google News — Indian cycling races"
+    },
+    {
+      "id": "delhi-velodrome-upgraded-to-uci-standards-ahead-of-track-asia-cu-7c49124",
+      "title": "Delhi velodrome upgraded to UCI standards ahead of Track Asia Cup - The Statesman",
+      "published_at": "2026-12-14",
+      "publisher": "The Statesman",
+      "category": "India cycling",
+      "type": "race",
+      "summary": "Delhi velodrome upgraded to UCI standards ahead of Track Asia Cup The Statesman",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUXR3ZzRCbUlFd2doTFhScmo3VzBTcWJaVzlJNGNHVFdFb0dNa1g0NjJHcVNfaGZGM0NVSHJ2RV9SMjU1NlpZZmc0LVRYU2dpcTA2MTRnVWYyTUhYbjhoSVgzbUtBN1dtWXl3WlBvZFJFcUcwUHhoZnp2LU9rY0FRMV9uM0pSNjd4eEVPdzN2TUJRUVlrTXFnUjRlVFVnejlLeldyZmtfbUUwRHZGdVNGS3d3NEYxZXFu0gG-AUFVX3lxTE14djVmVXhlaWJ3S1p0RnJNbDRIUzBiUzZNcVpFeHJKblg2T3VxdlE5dGxHR3pCM3E2cHpyd1JwaGVFUEVoT0tHV1oxd2FHZDZhdGZvSk83R3NGR3pPemswMjNZNlBpSlFmZFFvSjZjV3RNYnpJV0x0WTNDTzh0azV5ZUJLS3Z3dXQ0OHIyc2ZENEFMWHZSM3haZFNNMG5SaXBndl8yZFJJWjNRUzZQUVB1RzZkZVdtS2FEb0ViNXc?oc=5",
+      "verified_at": "2026-12-14",
+      "discovery_source": "Google News — Indian cycling races"
+    },
     {
       "id": "pakistan-bangladesh-pull-out-of-track-asia-cup-ii-cycling-event--c883d4c",
       "title": "Pakistan, Bangladesh pull out of Track Asia Cup II cycling event in New Delhi - The Times of India",
@@ -1167,42 +1203,6 @@
       "summary": "UCI Track Cycling World Championships 2021: Get schedule and watch live streaming in India olympics.com",
       "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTDJuQ2s0c05uRmpnR0k1T2ZBMjQwWElXZ0JNUkJIOXF0WUtlLWpyakZEZTZtMnBjVUxoZVM2Y0N4M29SR0w0Qm16UE92RnZYT3BHaUF3U1pvMVFYQW5fQnNvQWZiZ2p6bkk0a19CRkkwcmEzX3JzOHVRY1dnRXVmaUQtc2dyTUpSUHN0ejZ0ZndwX0ZzRW9yNmdpaw?oc=5",
       "verified_at": "2026-11-27",
-      "discovery_source": "Google News — Indian cycling races"
-    },
-    {
-      "id": "india-s-cycling-coach-kevin-sireau-eyes-medals-at-la-2028-olympi-1f10859",
-      "title": "India’s cycling coach Kevin Sireau eyes medals at LA 2028 Olympics - www.olympics.com",
-      "published_at": "2024-04-25",
-      "publisher": "www.olympics.com",
-      "category": "India cycling",
-      "type": "race",
-      "summary": "India’s cycling coach Kevin Sireau eyes medals at LA 2028 Olympics www.olympics.com",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPelJzTTFNN1BDb3JKc0dtYUU3WlVRdkNNNDB2VnB5ZGp4cUNzUkJyM2ozUUxFcWJZQ0Fnc1M3Y1hrdGx3ZFdUYl8zMmkySzQyMVpXRG1lcWRSbnF4NUVZcGo5T1NoLWhOaVJNLVhpSXA5ZFBuODhXbnRQaDhRTGVzVHZWbk9RNmVSRnRyZGdHQWU5OUl4RlVJ?oc=5",
-      "verified_at": "2026-11-05",
-      "discovery_source": "Google News — Indian cycling races"
-    },
-    {
-      "id": "asian-track-cycling-championships-2024-india-s-elite-cyclists-dr-963a08e",
-      "title": "Asian Track Cycling Championships 2024: India’s elite cyclists draw blank - Olympics",
-      "published_at": "2024-02-26",
-      "publisher": "Olympics",
-      "category": "India cycling",
-      "type": "race",
-      "summary": "Asian Track Cycling Championships 2024: India’s elite cyclists draw blank Olympics",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMlJyYVBGZ0lsajNjaVByN21xeV8xYnh6RjFTakY2ZHdNMzNqZkRub2FlLXc4MnFQSE9xR0piZy1EX0hCZlJrQWQwS3hTUlYtck91V0xGTWZQVVFYTFA2UjBGeS1oRXlFUXdnZWd5M21RNkcxMm1zOTF0SmRGTy1YQ0ZSVUpveDlIUkdieW13YW9nOTF1cHo4?oc=5",
-      "verified_at": "2026-11-05",
-      "discovery_source": "Google News — Indian cycling races"
-    },
-    {
-      "id": "india-add-more-gold-and-silver-at-asian-track-cycling-championsh-c8e9c59",
-      "title": "India add more gold and silver at Asian Track Cycling Championship - Rediff",
-      "published_at": "2024-02-24",
-      "publisher": "Rediff",
-      "category": "India cycling",
-      "type": "race",
-      "summary": "India add more gold and silver at Asian Track Cycling Championship Rediff",
-      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORnBObXVjdFdDakJ2d3VZdUJlRDhXNW82alZKU3VzUTlVUk0wQm4tQnpXeE5TWFVHLWNYR1l0R2tGZHpBay1kdmp2MFRXV0RGdnVQWDl4ZEJOX0dJTnBnV21zVGZRVXo3VGdVUFF5SlRCTWlvaGJEdVgtOHNRbHMtUzFPUlRHWFhKQ0Z5cHhtVVhob1owOWRaZEhJcVF4TmVHOUs3RDg5UFg1VlpDczlEcTNsV0tiUGvSAboBQVVfeXFMUHlUYzVEdU56VHBzYmt0VEJqejlTSHA1czZ0QlNqZk5FR2UzQmtHSHF3Vl9QR0V0OWZtMnF1VTdtSUJ0X3pLV2lfdEU5QlRYVGxWc0VzWm90cVVkMVZQTkRXQmVUcnlfT1d4ZHNZMV9QNVZESFV0YXpESUNqVUp6S3VIY2ZzZ2NuRmdtbUVvYjFua2VkcFpWUGYzMDUweDFGVjdrOW5JTUl6TkpEU3A3U1BPWTNLbno4Q3RR?oc=5",
-      "verified_at": "2026-11-05",
       "discovery_source": "Google News — Indian cycling races"
     }
   ]
