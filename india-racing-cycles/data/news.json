@@ -1,10 +1,22 @@
 {
   "meta": {
-    "last_updated": "2026-12-20",
+    "last_updated": "2026-12-21",
     "note": "Initial launch story. The original article is linked; open it for full context.",
-    "automation_last_run": "2026-12-20T12:28:32.699450+05:30"
+    "automation_last_run": "2026-12-21T13:16:03.986288+05:30"
   },
   "news": [
+    {
+      "id": "national-road-cycling-championships-set-for-coimbatore-after-37--afa4a82",
+      "title": "National road cycling championships set for Coimbatore after 37 years - NYOOOZ",
+      "published_at": "2026-12-20",
+      "publisher": "NYOOOZ",
+      "category": "India cycling",
+      "type": "race",
+      "summary": "National road cycling championships set for Coimbatore after 37 years NYOOOZ",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMlNHZ29jNVpFODhfNjN5bDdWdjRaTFEyQWpvU1dZMEQzTXpiQ29VN0paMGRuUGl4Y1A0TXBjRHpPYkJZS0FrUUVzOVExd0dJSXdNMGJiajJzX3BuaVBFOHU2dzBEZ0xxQ19TNnpJNWQ5UXRkaTAxdjlpRkdPUDZKUFp2WnYtbncwRlV6eGFoM1c1bDZOV0x5d0tGYVlXOVM1UEFyd2F4cXY?oc=5",
+      "verified_at": "2026-12-21",
+      "discovery_source": "Google News — Indian cycling races"
+    },
     {
       "id": "coimbatore-to-host-national-road-cycling-championships-after-37--b387a73",
       "title": "Coimbatore to host National Road Cycling Championships after 37 years - The Times of India",
@@ -99,6 +111,18 @@
       "summary": "Ulfat Mushtaq pedals her way into Kashmir’s cycling history Awaz The Voice",
       "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX0JfcDJ5MUZXVjNuQ1o4TGZlMU83Ny1RbExETGtrbTl4TE5VMG40UFpKeVdQZHo5N29UcTFHNUJ2TnhMVm1aQWFCT2NQMVNfeUpFUHhTNUl5TDhuSUQ4NVEyNEdFY0FLTFRZQVRrSTRQODN3TmZPSFM2dEdteWpuVWhBLThXeldHRkdQaUpvX0hhTGt3NFc0SVc5Yjl2cjFLNmpSZDRzSHg5dnA3LVE?oc=5",
       "verified_at": "2026-12-18",
+      "discovery_source": "Google News — Indian cycling races"
+    },
+    {
+      "id": "cycling-harshita-swasti-star-as-india-continue-medal-run-in-trac-8e89587",
+      "title": "Cycling: Harshita, Swasti Star As India Continue Medal Run In Track Asia Cup 2026 - Ommcom News",
+      "published_at": "2026-12-17",
+      "publisher": "Ommcom News",
+      "category": "India cycling",
+      "type": "race",
+      "summary": "Cycling: Harshita, Swasti Star As India Continue Medal Run In Track Asia Cup 2026 Ommcom News",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVE1GSTBuY2Q4a3lySUlWMXpiQWRmRldZaC1zeVdNVHE1MHJzTnB0R1VIcXFNdVUybWVKMXNQMHlnamlwQzg0Zl9ZZEFGTFdPOXBHUnRYbjRHbF9Bbzh3YVRVUTVaUFptSEZQd19scGxMQ01XRlVQX0xxbW9LWWFXTU9fX0FoR0ZRTU5mTUNQbHlxbnRYaWhUVUt5d3I2M3ZkYmtiUzBVb2gzTGk1MTFUYjI5U3Z5UQ?oc=5",
+      "verified_at": "2026-12-21",
       "discovery_source": "Google News — Indian cycling races"
     },
     {
@@ -231,6 +255,18 @@
       "summary": "Delhi velodrome upgraded to UCI standards ahead of Track Asia Cup The Bridge - Home of Indian Sports",
       "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTFSVmZ4YlFqOXpESS1ISm5aa0VvU2dXeG5Oc2tFdVJrTElYY0JQZXRTVHhqclRRdjhnb3JTbXRxNWtYZmVvamNYRmtyUXRLLTNBQm04bXJRQjBvT1pGc1FBMl8zVk51QUlRRmNwVkJzaHZkUTdYU2RrdXlXX1RINms3TElYZ9IBiwFBVV95cUxOd0ZEQl9vdFF0ajJqUVZvYkM1eDdndmdMNlZNbVBMSjF4OUxiSHhvclZndUlwWWZzQXRuTThuWjRJdTNTS0JGQjZOTlRrTFpLcW1HSUJoTzJ1NERBbXlySlA5ZEhPMWh4N1FLdG0wNjlQdmczeW5rS1l5YkpBQWZ4QmJGdFd0U1IxTlhJ?oc=5",
       "verified_at": "2026-12-16",
+      "discovery_source": "Google News — Indian cycling races"
+    },
+    {
+      "id": "indira-gandhi-indoor-velodrome-restored-for-track-asia-cup-ii-th-d7b68b5",
+      "title": "Indira Gandhi indoor velodrome restored for Track Asia Cup II - The News Mill",
+      "published_at": "2026-12-14",
+      "publisher": "The News Mill",
+      "category": "India cycling",
+      "type": "race",
+      "summary": "Indira Gandhi indoor velodrome restored for Track Asia Cup II The News Mill",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdzF4QWw0Q1gyOU03R2NtM3IyMkhrVW15VlJMT0xubHNRLW50TUw5RUZ3UXZEMkZ3MzByNmdGWDJqTW1HRnBBRnIxUUZYQlVyTUpNMm50Y1ZNN0xKOTB2N0hfTlV2TTRYOHA5cDNYc28yM3pOZjN6OHA2M1RJeS0wSmJyNWZBUWowNEE1SmNUTks4TFBzSnYxam5B?oc=5",
+      "verified_at": "2026-12-21",
       "discovery_source": "Google News — Indian cycling races"
     },
     {
@@ -1168,42 +1204,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeFNPS055VmtiT3FzY3oyRi1tMFBJTnJQbGxnNEFRbzFVTXl3clE2aTRuV0RFTFBnT3dnbkl4SzBOWU9MZnozUHBSbDRCM0NkRkdVUGI4ZGZzck9PdmVKV1pGM2UzdWJITUk5ekYzeGZLU0o0X3lPeU5qTk1wZXgwYXZ4U2ZlaGVlbEwzQ0ZqX2F5dmZBLWlzOXllWFdMT3dRTi1TRnhid093LUhnX05nd2pFblRSTUtu?oc=5",
       "verified_at": "2026-11-05",
       "discovery_source": "Google News — Indian cycling races"
-    },
-    {
-      "id": "india-s-rising-momentum-in-para-cycling-events-telangana-todayht-95cbec1",
-      "title": "India’s rising momentum in para cycling events - Telangana Today",
-      "published_at": "2026-02-16",
-      "publisher": "Telangana Today",
-      "category": "India cycling",
-      "type": "race",
-      "summary": "India’s rising momentum in para cycling events Telangana Today",
-      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82Mnljd2NZMnhCUFJLZldvTmlTYWc1anMtSFVnMEZydU9HWTdSdDRsWk9rak95czBMdEo5dElfaEltYkRHTWh1V1U5eExIZU9vNFIwbC0yUXA0VHhFdEFjYXVnRkpWcUx0ZUFpUkJlM0YzbFNFN2FLd2t1NnI?oc=5",
-      "verified_at": "2026-11-05",
-      "discovery_source": "Google News — Indian cycling announcements and results"
-    },
-    {
-      "id": "cycling-track-asia-cup-double-delight-for-india-as-rojit-and-cel-d4fe063",
-      "title": "Cycling | Track Asia Cup: Double delight for India as Rojit and Celestina triumph - The Hindu",
-      "published_at": "2026-01-31",
-      "publisher": "The Hindu",
-      "category": "India cycling",
-      "type": "race",
-      "summary": "Cycling | Track Asia Cup: Double delight for India as Rojit and Celestina triumph The Hindu",
-      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaXJNa0c1QXdzVXQzZlhDX1N6WUdrRk42RUJuSDAwNjNnbm9Wazhvb3A1c1JSdlFIVldES3J2N0Z2TUZubHgxR1l6XzBSWjdyYXktRjdIQnpaa1hNTWFSakt3QTJicENLbF9DdmZzN1BhV2t2R1NwOFprem9kU1NXTWktSzVvaXE2NlBKbnJEekVsdnRCUWdPQnctaHJkN09wRDVBWVE0dW1tN0dIc2hqRzZWZmVwRlg1UE1Qd1ZkTFd1TThBczNYOUlGNE5CTHQ4Z2UwUG5OMlRfUdIB4AFBVV95cUxPUXlaN285Y0VzakZLV0c2NEttYXU0RFlyME9qOFNfN05OV0VtTDRBTFdmSFd2cnYwSTVhclFiT3cybnpBaktPeVdvVWh5WXRCZjQ0c2swNU5uMFA2MHBKMThuM1RSeVVDUFRyOWdwVXJzNUZfUGpoR3JGZllUVV9Vbm1LSEo1NDk1SHZpeHlxbE93MElrRFc4N1VsYXBiRElTYmViN0FyOEQxRjhoVy00WlVNcnVyOFNWZGNWQ3o0MzRseXUzdkZ6TDhJajFpNGw2NjVVTkFpQ1RmaERuSzNIVA?oc=5",
-      "verified_at": "2026-11-05",
-      "discovery_source": "Google News — Indian cycling announcements and results"
-    },
-    {
-      "id": "how-indian-riders-are-using-pune-grand-tour-2026-to-learn-and-br-9caf93d",
-      "title": "How Indian riders are using Pune Grand Tour 2026 to learn and bridge gap with international cycling - Firstpost",
-      "published_at": "2026-01-22",
-      "publisher": "Firstpost",
-      "category": "India cycling",
-      "type": "race",
-      "summary": "How Indian riders are using Pune Grand Tour 2026 to learn and bridge gap with international cycling Firstpost",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWlI2eGx4VlpLZFE2N1B4YkpQUFJwUjI0ZEJBTTNUM0hFSmJ4eHZlTmJUOXVYNTNoMUQ2cUJpUHJ4ZHRNQS0ydlMtLUZmc0ptakdkNG11cXBtc2FLX2E4aDFBX25jV3Bpei1vOEg3cVFXVDBCblBGX0dDYW9tSWJJZFdjVktnOHFvWUxsYXJEY0VoQTN0WlJNX211cUpOaGZSM3NocdIBqgFBVV95cUxPVzN4cWZHTzhSblNzVVplU0J3YnVjV2Zlel9VcEoyZzRJYkl2TjJvQzJYdmZGM01qT0RYc2R4alllWld3b1l2cWtLcG82U0cwc3FjazhfVHk1bVNRWjlDUnB2RHpOaTBqQ3VxU2NfWmd4dm9ic01qUDdtVnN4WjZHQ0lSbmQ4cmx5WVp6YTFRb0RRdHdaM3A0U0YxUEJzQUpvN3NjV3BNdDhUdw?oc=5",
-      "verified_at": "2026-11-05",
-      "discovery_source": "Google News — Indian cycling announcements and results"
     }
   ]
 }
