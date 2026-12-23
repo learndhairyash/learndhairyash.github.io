@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "note": "Initial launch story. The original article is linked; open it for full context.",
-    "automation_last_run": "2026-12-22T13:25:19.727276+05:30"
+    "automation_last_run": "2026-12-23T13:14:39.373740+05:30"
   },
   "news": [
     {
@@ -99,6 +99,18 @@
       "summary": "Monkey Causes Stir At Delhi Cycling Event At Indira Gandhi Stadium Rediff.com",
       "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSF92c2ZualZHd0x5dXk2YnFYcWY4LXlQNV9ZNUJVaFVsemR0bzdLcWlhci10N3ZUWDd1SXJfSjkxWE5icEgzNEF4S3BndnFaMm1rR2lqRlNiVlNqR2tJVmFtbUtWZG1oNVpLQngxSXI1Q3dNa1ZsNllXTHRLSnE4X0JDelVNWUYtYWM2REp4N1Nuak9xWGN3SHFGYXpNdXJnTndj0gGmAUFVX3lxTE1RckRUQmRYSWdkVjFEaXEtRXNodUNpQzFIOEM0WHlLeDhXelhWTkZSVDRGM3Fkd1pRMlZOWmUzclVRMDJPdkRRaUllZFZya0YwYU8zbXh2TFhYYUhBa1Q3dS1wZ2RPcC1UaVNZcjVsbUNvUHNvdkkwNDFtT0pqa0g0ckpnWVRRVzVaREc5NldjVXFXbGtPa0NQMy1ibzZ3cGxRaEJSTnc?oc=5",
       "verified_at": "2026-12-19",
+      "discovery_source": "Google News — Indian cycling races"
+    },
+    {
+      "id": "cycling-harshita-swasti-star-as-india-continue-medal-run-in-trac-e891f4c",
+      "title": "Cycling: Harshita, Swasti star as India continue medal run in Track Asia Cup 2026 - Cityairnews",
+      "published_at": "2026-12-18",
+      "publisher": "Cityairnews",
+      "category": "India cycling",
+      "type": "race",
+      "summary": "Cycling: Harshita, Swasti star as India continue medal run in Track Asia Cup 2026 Cityairnews",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSWFvTWhRQXdyMFZkOER1YXV1T3RIdkM4TElKYzdrRTBya1lrMFcwTXJjT0xyZElXdHYycnEtbkMtM3ROSXF3V3NGLTR4QU5wSDhjN29BQkJYbXpjM0t6T3FHN0x4c1M1MFFHRDd4czd1ZEFVQjVIRzJ0U2U2Qk9IWXJpNDJwVjNyOEI1R2IxWWt0b1Nwck0wWnNxVmhLLUQ2VnFwX1pSSmtzZF9EdHJBdEItQVR3QQ?oc=5",
+      "verified_at": "2026-12-23",
       "discovery_source": "Google News — Indian cycling races"
     },
     {
@@ -279,6 +291,18 @@
       "summary": "Indira Gandhi indoor velodrome restored for Track Asia Cup II The News Mill",
       "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdzF4QWw0Q1gyOU03R2NtM3IyMkhrVW15VlJMT0xubHNRLW50TUw5RUZ3UXZEMkZ3MzByNmdGWDJqTW1HRnBBRnIxUUZYQlVyTUpNMm50Y1ZNN0xKOTB2N0hfTlV2TTRYOHA5cDNYc28yM3pOZjN6OHA2M1RJeS0wSmJyNWZBUWowNEE1SmNUTks4TFBzSnYxam5B?oc=5",
       "verified_at": "2026-12-21",
+      "discovery_source": "Google News — Indian cycling races"
+    },
+    {
+      "id": "cycling-federation-of-india-upgrades-indira-gandhi-indoor-cyclin-a1da16c",
+      "title": "Cycling Federation of India upgrades Indira Gandhi Indoor Cycling Velodrome to world-class, Olympic-level facility ahead of Track Asia Cup II - ANI News",
+      "published_at": "2026-12-14",
+      "publisher": "ANI News",
+      "category": "India cycling",
+      "type": "race",
+      "summary": "Cycling Federation of India upgrades Indira Gandhi Indoor Cycling Velodrome to world-class, Olympic-level facility ahead of Track Asia Cup II ANI News",
+      "source_url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPTThxc0dMcE5qUU1uZC0wNVNOdXdTX25TT3JPSXI4eGpka0puMTI2ZTA1V2w3dnhENE1kSVVmemNVUW05S21kNmFfbVh1MEo3YnRVY3FsLVpYcG1oNmFRWDRabm94b1ZDRURZcXpLLWEtQ0RhdXV6VERIeklkUzMxQVEzOXE2aVhMeXp3VU0wcGZsQlBTRUwyM2p2eDhuNWx0bGpYTzZrb25FT0JhUU5vVVFWVDlCRHQ1TVRQU3U2MktPWThyT0ZEQ2tScTV5UjFRR2ZseVJTZHRmLTIxamhvSHJiSzA1M3hmeE96MWVFYWZhTnVZcVI0Vjg5MlZrdjZTRzVqWTdMZEoxWlZ4WUFsZ0ZQU2V0ZnlhdEtBaVIzMkU0NjQ?oc=5",
+      "verified_at": "2026-12-23",
       "discovery_source": "Google News — Indian cycling races"
     },
     {
@@ -1180,30 +1204,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQk5BV1FQZUFobzNtdUEtX3lEVE53dm9SUjhoVS1iUXBRTUJhbWgwUFNTTHYtZGoxR3NFNGdqOXlVZFBPYWZoUlR3aGtKZWdoZVlMX2Z6TTU1b3M5T2t2VlNSczVWaWo1VE8yd3V1b19ZS3F2aDZpdEF2bkxuMDIzelZweE4xN2IxNFdNY25GMnVUWFpydmRrMXdTWkZTcEZtRkgzdGVSRVJFWWx5M01WVDRJb1RVcFlwTUE?oc=5",
       "verified_at": "2026-11-19",
       "discovery_source": "Google News — Indian cycling races"
-    },
-    {
-      "id": "from-a-challenge-to-a-legacy-how-naveen-john-s-unlikely-cycling--5d6dd0b",
-      "title": "From a challenge to a legacy: How Naveen John's unlikely cycling journey started - India Today",
-      "published_at": "2026-03-25",
-      "publisher": "India Today",
-      "category": "India cycling",
-      "type": "race",
-      "summary": "From a challenge to a legacy: How Naveen John's unlikely cycling journey started India Today",
-      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMXJLeDlNVUFLdEN4ZDdnMktQV0ZhZHM2NEJ6bm1WcFZpM1owVjhyb25rN1gybWJYRDBQWHJhRnB4eFRDeTlUVUtKVG5RbHdsQnc4dk9oZ1dtTG5WNExxWkJVMjNUSHZsdHJZbkRDZXBrNDQ5VHF0ZVFmNTRfTlNQMkNiTW1panpoa01oTGY0R3lmUVEyX25jSWp6WENzR19qS1Q5bXpXZ2xKOW5DWkxUS3Y0X3dqSi1jdlBucGFtOF9ONVVYOHVhWmkwT042cUduUWloUdIB2gFBVV95cUxNdHhlRTZsN2JPdTZFRDhhNTVxOURVcjRsWnlGdktPbTYyZXJJcUlVNmhjVEpMT3RSekdnMldONlVyaDF1Rnd1a1hJbUg2WkpSZnFmZFdmQkFQU294NG45LWhYTUNPRkp4TGVEa05WNWo3NDF5Slgwakh3enI2UThHbkpSQnlNeVR5TWVGcWd2clIxY29pR1g4a0taekYtTGhyQXRrRFNBeGF1VzZBc2tNTjY1Y1dleURjeG5lRUdFbEJrajRGWDJHQlNlbml2X1pKZGp3eGl6Tlczdw?oc=5",
-      "verified_at": "2026-11-19",
-      "discovery_source": "Google News — Indian cycling races"
-    },
-    {
-      "id": "gpnews1703-indian-cycling-is-making-big-moves-global-pelotonhttp-2c91c18",
-      "title": "#GPNews1703 - Indian cycling is making big moves - Global Peloton",
-      "published_at": "2026-03-17",
-      "publisher": "Global Peloton",
-      "category": "India cycling",
-      "type": "race",
-      "summary": "#GPNews1703 - Indian cycling is making big moves Global Peloton",
-      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TUmpRc3E1NGoya3JTQjRlQTlDZS1MNDFnRVAwV2NGUHhtaDVyZnNvQUM5cGhCQWI0aW5iWlNQZXQtYlhPLTRGZzI4TDRKc3NSemxCMDRXeVBPZ2IyV3hMWkpvbFotQTBkakszZUY3eDV5cTI0MWZpNlkyUkY?oc=5",
-      "verified_at": "2026-11-23",
-      "discovery_source": "Google News — Indian cycling announcements and results"
     }
   ]
 }
